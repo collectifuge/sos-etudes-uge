@@ -48,6 +48,20 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .cta{display:inline-block;background:var(--accent);color:var(--bg);text-decoration:none;font-weight:600;padding:.6rem 1.1rem;margin:.5rem 0}
 .sources{font-size:.85rem;color:var(--muted)}
 .sources li{margin:.35rem 0}
+
+.act{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin:1.5rem 0}
+@media (max-width:560px){.act{grid-template-columns:1fr}}
+.act a{display:block;text-decoration:none;background:var(--accent);color:var(--bg);padding:1rem 1.1rem;font-weight:600;line-height:1.35}
+.act a span{display:block;font-weight:400;font-size:.9rem;opacity:.85}
+.mail{background:var(--surface);border:1px solid var(--line);padding:1.25rem}
+.mail .field{font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600;margin:1rem 0 .35rem}
+.mail .field:first-child{margin-top:0}
+.mail pre{white-space:pre-wrap;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--accent-soft);padding:1rem;margin:0;max-height:24rem;overflow:auto}
+.mail .row{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem}
+.mail .row pre{flex:1 1 16rem;max-height:none}
+.copy{font:inherit;font-weight:600;font-size:.95rem;background:var(--accent);color:var(--bg);border:0;padding:.6rem 1rem;cursor:pointer;min-height:44px}
+.copy:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.steps{padding-left:1.4rem}
 footer{margin-top:3rem;color:var(--muted);font-size:.9rem}
 </style>
 </head>
@@ -60,6 +74,7 @@ footer{margin-top:3rem;color:var(--muted);font-size:.9rem}
 <p class="lead">Nous sommes des étudiantes et des étudiants de l’Université Gustave Eiffel, de toutes les filières et de toutes les sensibilités. Nous ne prenons position ni pour ni contre les revendications des mouvements en cours. Nous défendons une seule chose, qui nous concerne tous : <strong>le droit d’étudier</strong>.</p>
 <p class="motto">Manifester est un droit. Étudier aussi.</p>
 <nav aria-label="Sommaire">
+<a href="#agir">Agir maintenant</a>
 <a href="#revendications">Nos demandes</a>
 <a href="#pourquoi">Ce que les blocus nous coûtent</a>
 <a href="#loi">Ce que dit la loi</a>
@@ -75,13 +90,57 @@ footer{margin-top:3rem;color:var(--muted);font-size:.9rem}
 </div>
 </header>
 
+<h2 id="agir">Agir maintenant : 2 minutes</h2>
+<p>Deux gestes simples pour demander la réouverture de notre université.</p>
+<div class="act">
+<a href="https://www.petitionenligne.net/petition_etudiante_pour_la_levee_des_blocus_et_la_reouverture_permanente_des_batiments" target="_blank" rel="noopener">1. Signer la pétition<span>Levée des blocus et réouverture des bâtiments</span></a>
+<a href="#mail">2. Écrire à la présidence<span>Le mail est prêt : copie, colle, envoie</span></a>
+</div>
+
+<h3 id="mail">Le mail à envoyer à la présidence</h3>
+<ol class="steps">
+<li>Copiez l’objet et le message avec les boutons ci-dessous.</li>
+<li>Collez-les dans un nouveau mail, depuis <strong>votre adresse universitaire</strong> de préférence.</li>
+<li>Remplacez les éléments entre crochets [ ] par vos informations, puis envoyez.</li>
+</ol>
+<div class="mail">
+<div class="field">Destinataire</div>
+<p style="margin:0"><strong id="mail-to">presidence@univ-eiffel.fr</strong></p>
+<div class="field">Objet</div>
+<div class="row">
+<pre id="mail-subject">Demande de levée des blocus et de réouverture des bâtiments</pre>
+<button class="copy" type="button" data-copy="mail-subject">Copier l’objet</button>
+</div>
+<div class="field">Message</div>
+<pre id="mail-body">Madame, Monsieur,
+
+Je suis étudiant(e) à l’Université Gustave Eiffel, en [ANNÉE] de [FORMATION]. Je vous écris pour vous faire part de mon inquiétude face aux blocages répétés qui perturbent le bon déroulement des enseignements.
+
+Ces blocus ont des conséquences directes sur les étudiants : cours annulés ou déplacés, programmes qu’il faut condenser, évaluations dans des conditions dégradées. À terme, c’est la qualité de notre diplôme et la valeur de nos années d’études qui sont en jeu. Beaucoup d’entre nous préparent des poursuites en master, des candidatures sélectives ou une insertion professionnelle, et ne peuvent pas se permettre de voir leur formation fragilisée.
+
+Le droit de s’exprimer et de se mobiliser est légitime. Il ne doit cependant pas empêcher les autres étudiants d’accéder à leurs cours. Nous demandons donc :
+
+- la levée des blocus en cours et la réouverture des bâtiments dans les meilleurs délais ;
+- la mise en place de mesures concrètes pour prévenir de nouveaux blocages et garantir à chacun l’accès aux bâtiments ;
+- le maintien des cours en présentiel, dans le respect du droit de chacun à s’exprimer comme à étudier.
+
+Ces demandes sont portées par le collectif Union des Étudiants pour la Continuité Universitaire (UECU), qui rassemble des étudiants attachés à la continuité pédagogique.
+
+Je vous remercie de l’attention que vous porterez à ce message, et vous prie d’agréer, Madame, Monsieur, l’expression de mes salutations distinguées.
+
+[PRÉNOM NOM]
+[FORMATION, ANNÉE]
+Université Gustave Eiffel</pre>
+<p style="margin:.75rem 0 0"><button class="copy" type="button" data-copy="mail-body">Copier le message</button></p>
+</div>
+
 <h2 id="revendications">Nos demandes</h2>
 <div class="demand">
 <p><strong>Que chaque étudiant puisse, à nouveau et durablement, accéder à ses cours en présentiel.</strong></p>
 <p>Nous demandons à la présidence de l’université :</p>
 <ol>
 <li><strong>La levée des blocus et la réouverture des bâtiments</strong>, pour un retour rapide à un enseignement en présentiel normal.</li>
-<li><strong>Une adaptation du programme évalué</strong>, filière par filière, en fonction du contexte correspondant, car les cours en distanciel ne sont pas équivalent à des cours en présentiel</li>
+<li><strong>Une adaptation du programme évalué</strong>, filière par filière, en fonction du contexte correspondant, car les cours en distanciel ne sont pas équivalents à des cours en présentiel.</li>
 <li><strong>Une règle claire pour l’avenir</strong> : toute mobilisation, quelle que soit sa cause, doit pouvoir s’exprimer — assemblées, tracts, manifestations — sans empêcher les autres d’étudier, comme le prévoit déjà la loi.</li>
 </ol>
 </div>
@@ -193,5 +252,23 @@ footer{margin-top:3rem;color:var(--muted);font-size:.9rem}
 <p>Union des Étudiants pour la Continuité Universitaire — collectif étudiant apolitique et indépendant de l’Université Gustave Eiffel.</p>
 </footer>
 </main>
+<script>
+document.querySelectorAll('.copy').forEach(function(btn){
+  var label=btn.textContent;
+  btn.addEventListener('click',function(){
+    var text=document.getElementById(btn.dataset.copy).innerText;
+    function done(){btn.textContent='Copié !';setTimeout(function(){btn.textContent=label;},2000);}
+    if(navigator.clipboard&&window.isSecureContext){
+      navigator.clipboard.writeText(text).then(done,fallback);
+    }else{fallback();}
+    function fallback(){
+      var t=document.createElement('textarea');t.value=text;t.setAttribute('readonly','');
+      t.style.position='absolute';t.style.left='-9999px';document.body.appendChild(t);
+      t.select();try{document.execCommand('copy');done();}catch(e){btn.textContent='Sélectionnez le texte et copiez-le';}
+      document.body.removeChild(t);
+    }
+  });
+});
+</script>
 </body>
 </html>
